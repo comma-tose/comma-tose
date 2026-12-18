@@ -3,13 +3,9 @@
 You might also know me as Comma, Luna, or as Oko.
 I am genderfae and use any pronouns except for he/him.
 
-I know some Java and Lua.
-
 Website: https://comma.nekos.team/index.html
 
 Discord: nil.luna
-
-Stoat: comma.tose#0795
 
 Signal: commatose.18
 
